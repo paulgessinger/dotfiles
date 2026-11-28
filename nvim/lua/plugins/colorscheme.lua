@@ -8,7 +8,7 @@ local colorscheme
 if theme == "light" then
   colorscheme = "catppuccin-latte"
 else
-  colorscheme = "catpuccin-frappe"
+  colorscheme = "catppuccin-frappe"
 end
 
 return {
